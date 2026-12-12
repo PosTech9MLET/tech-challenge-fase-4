@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T00:22:59.381Z",
+  "updatedAt": "2026-12-12T01:14:07.431Z",
   "command": "update",
   "gitHead": "c2f2f0e46009bff13bf08560328be8a73d49ebf6",
-  "model": "claude-sonnet-5-5",
+  "model": "gemini-2.5-flash",
   "status": "interrupted",
   "language": "en"
 }
